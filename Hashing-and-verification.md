@@ -1,0 +1,10 @@
+`dd-auth` uses the BCrypt hashing algorithm to hash and verify passwords.
+
+BCrypt has been chosen because it has been proven to be cryptographically sound. That said, some tradeoffs have to be made to leverage BCrypto to its maximum potential.
+
+Namely:
+ * Compared to more conventional (Sha256) algorithms, more computing power is generally needed to effectively hash a password.
+
+ * In our case, we require 13 rounds of BCrypt to effectively hash user passwords.
+
+ * Single core performance of the target deployment server is critical to hash passwords faster.
