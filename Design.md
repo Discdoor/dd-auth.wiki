@@ -1,1 +1,0 @@
-This section contains all of the technical design details of `dd-auth`.
