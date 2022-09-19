@@ -1,6 +1,6 @@
 `dd-auth` uses the BCrypt hashing algorithm to hash and verify passwords.
 
-BCrypt has been chosen because it has been proven to be cryptographically sound. That said, some tradeoffs have to be made to leverage BCrypto to its maximum potential.
+BCrypt has been chosen because it has been proven to be one of the most cryptographically sound algorithms out there right now. That said, some tradeoffs have to be made to leverage BCrypto to its maximum potential/effectiveness.
 
 Namely:
  * Compared to more conventional (Sha256) algorithms, more computing power is generally needed to effectively hash a password.
