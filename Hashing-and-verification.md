@@ -5,6 +5,6 @@ BCrypt has been chosen because it has been proven to be one of the most cryptogr
 Namely:
  * Compared to more conventional (Sha256) algorithms, more computing power is generally needed to effectively hash a password.
 
- * In our case, we require 13 rounds of BCrypt to effectively hash user passwords.
+ * In our case, we require 13 rounds of BCrypt to effectively hash user passwords. This number of rounds has been found to be "just-right", where the speed of computation in relation to security has been effectively leveraged.
 
- * Single core performance of the target deployment server is critical to hash passwords faster.
+ * Single core performance of the target deployment server is critical.
